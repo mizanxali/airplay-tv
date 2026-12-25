@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AirPlay</string>
+    <!-- The name shown in the Screen Mirroring list on a Mac, iPhone or iPad. -->
+    <string name="receiver_name">Mi TV</string>
+    <string name="starting">Starting…</string>
+    <string name="ready">Ready for AirPlay</string>
+    <string name="how">On your Mac, iPhone or iPad, open Control Center,\nchoose Screen Mirroring, then pick “%1$s”.</string>
+    <string name="same_wifi">Use the same Wi-Fi as this TV. Press Back to stop.</string>
+    <string name="connecting">Connecting to %1$s…</string>
+    <string name="no_network">No Wi-Fi</string>
+    <string name="no_network_how">Connect the TV to your Wi-Fi, then open AirPlay again.</string>
+    <string name="failed">AirPlay couldn’t start</string>
+    <string name="music_only">Music on its own isn’t supported. Choose Screen Mirroring instead.</string>
+</resources>
